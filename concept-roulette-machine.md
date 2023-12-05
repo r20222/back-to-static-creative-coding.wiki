@@ -7,3 +7,6 @@
 
 In de volgende codepen zag ik dat je een lijn kan animeren:
 * https://codepen.io/Dustin122183/pen/YzvjNxr?editors=1100
+
+In het volgende artikel vond ik info over animaren van lijnen:
+* https://css-tricks.com/almanac/properties/s/stroke-dasharray/
