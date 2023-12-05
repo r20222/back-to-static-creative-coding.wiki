@@ -12,3 +12,10 @@ Ik heb gekozen voor het eerste idee omdat het mij leuk lijkt om uit te vinden of
 Op codepen heb ik al een beetje getest hoe het kan werken.
 
 <img src="https://github.com/r20222/back-to-static-creative-coding/assets/101579892/7d09ee8d-e2e1-41f9-8618-ff5cbf1646fc" width=300px>
+
+## TLC Schets
+
+In de onderstaande schets heb ik mijn idee netter uitgeschets door gebruik te maken van verschillende kleuren en verschillende pen diktes.
+
+
+![image](https://github.com/r20222/back-to-static-creative-coding/assets/101579892/da17064e-e765-48f2-9014-5016a80df356)
