@@ -76,3 +76,12 @@ Nu komt het lastigste gedeelte, de JavaScript die nodig is om de animatie de mui
 ```
 
 Door `<svelte:window on:mousemove={handleMouseMove} />` wordt de functie handleMouseMove uitgevoerd. Met clientX en clientY worden de posities van de muis op het scherm berekend. Met  window.scrollY hou ik ook rekening met de y positie als ik gescrollt heb. Zoals in de eerdere code is te zien: `<svg style="transform: translate({ mouseX  }px, { mouseY - 190 }px)" width="500" height="200">` geef ik aan de SVG deze mouseX en mouseY gegevens door bij de transform. Bij mouseY heb ik nog -190 gedaan om het iets dichter bij de cursor neer te zetten.
+
+
+### Bronnen
+
+* ChatGPT
+* https://www.w3schools.com/graphics/svg_stroking.asp
+* https://css-tricks.com/almanac/properties/s/stroke-dasharray/
+* https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/d
+* https://duckduckgo.com/?q=retro+line+art&iax=images&ia=images
