@@ -33,3 +33,46 @@ In de bovenste code zijn een aantal interessante dingen:
 * stroke: dit geeft de kleur van de lijn aan.
 * fill: dit geeft de vulling achter de lijnweer.
 * stroke-width: dit geeft de dikte van de lijn weer.
+
+
+Bekijk de volgende CSS code die ik gegeven heb:
+
+```CSS
+/* Cursor animatie */
+path {
+  stroke-dasharray: 150 5;
+  stroke-dashoffset: 1000;
+  animation: dash 15s linear alternate infinite;
+}
+svg{
+	position: absolute;
+	z-index: 1000;
+}
+@keyframes dash {
+  from {
+    stroke-dashoffset: 1000;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+```
+
+`stroke-dasharray: 150 5;` geeft aan dat je lijn 150 lang is met daarna een gap van 5. Door de keyframe animeert het.
+
+Nu komt het lastigste gedeelte, de JavaScript die nodig is om de animatie de muis te laten volgen:
+
+```JS
+	let mouseX = 0;
+  	let mouseY = 0;
+
+  function handleMouseMove(event) {
+    mouseX = event.clientX;
+    mouseY = event.clientY + window.scrollY;
+  }
+```
+```Svelte
+<svelte:window on:mousemove={handleMouseMove} />
+```
+
+Door `<svelte:window on:mousemove={handleMouseMove} />` wordt de functie handleMouseMove uitgevoerd. Met clientX en clientY worden de posities van de muis op het scherm berekend. Met  window.scrollY hou ik ook rekening met de y positie als ik gescrollt heb. Zoals in de eerdere code is te zien: `<svg style="transform: translate({ mouseX  }px, { mouseY - 190 }px)" width="500" height="200">` geef ik aan de SVG deze mouseX en mouseY gegevens door bij de transform. Bij mouseY heb ik nog -190 gedaan om het iets dichter bij de cursor neer te zetten.
