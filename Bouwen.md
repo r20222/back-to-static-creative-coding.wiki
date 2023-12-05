@@ -29,7 +29,7 @@ In de bovenste code zijn een aantal interessante dingen:
 * binnen de d heb je:
 1. M: Dit is het startpunt met coördinaten.
 2. Q: deze geeft een kwadratische bezier kromme weer, het geeft een controlepunt en eindpunt aan.
-3. dit is eigenlijk een controlepunt, dus is eigenlijk het eindpunt ook.
+3. T: dit is eigenlijk een controlepunt, dus is eigenlijk het eindpunt ook.
 * stroke: dit geeft de kleur van de lijn aan.
 * fill: dit geeft de vulling achter de lijnweer.
 * stroke-width: dit geeft de dikte van de lijn weer.
