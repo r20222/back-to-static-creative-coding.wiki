@@ -25,7 +25,12 @@ In de onderstaande schets heb ik mijn idee netter uitgeschets door gebruik te ma
 Nadat ik wat inspiratie had opgedaan van pinterest en chatgpt had ik het idee om een soort kaartendek te maken waarmee je met buttons naar de volgende kaart kan gaan. Op elke kaart is een tip te lezen over hoe je plastic vervuiling kan tegengaan of feitjes over plasticvervuiling. De feitjes zijn: 'disastrous' en de achtergronden van de kaarten wil ik hippy chique maken.
 
 Bekijk hieronder mijn schetsen.
+![image](https://github.com/r20222/back-to-static-creative-coding/assets/101579892/984c877f-1e01-4c70-995d-240a716093c5)
+
 
 ## Week-2 TLC schets
 
-Bekijk hieronder een TLC schets. 
+Bekijk hieronder een TLC schets. Ik heb hier erop gelet om het kaartendek eruit te laten springen met kleuren.
+
+![image](https://github.com/r20222/back-to-static-creative-coding/assets/101579892/143faf4b-9856-49e0-97bd-08252c4dc99c)
+
