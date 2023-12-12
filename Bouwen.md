@@ -293,3 +293,4 @@ Dit bovenstaande stukje code zorgt ervoor dat je de juiste kaart te zien krijgt.
 ## week-2 bronnen
 
 * https://www.instagram.com/p/CoKqzVoPotD/?igshid=MzRlODBiNWFlZA%3D%3D
+* https://css-tricks.com/snippets/svg/curved-text-along-path/
