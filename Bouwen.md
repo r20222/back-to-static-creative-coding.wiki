@@ -1,16 +1,16 @@
-## onderzoek lijn & cursor
+## week-1 onderzoek lijn & cursor
 
 Ik ben gaan onderzoeken of ik een lijn de cursor kan laten achtervolgen. 
 Hierbij heb ik als bronnen ChatGPT en CSS Tricks gebruikt. Ik wist al wel dat je een svg lijn kan animeren maar hier ga ik wat meer onderzoek naar doen.
 
 https://codepen.io/R522022/pen/XWOoajX
 
-## stroke-dasharray
+## week-1 stroke-dasharray
 
 Deze CSS eigenschap kan je gebruiken om aan te geven hoe lang een lijn moet zijn en hoe lang de ruimte tussen een lijn is. 
 
 
-## Code
+## week-1 Code
 
 Om mijn ontwerp uit te werken heb ik een SVG nodig, bekijk de onderstaande code:
 
@@ -78,7 +78,7 @@ Nu komt het lastigste gedeelte, de JavaScript die nodig is om de animatie de mui
 Door `<svelte:window on:mousemove={handleMouseMove} />` wordt de functie handleMouseMove uitgevoerd. Met clientX en clientY worden de posities van de muis op het scherm berekend. Met  window.scrollY hou ik ook rekening met de y positie als ik gescrollt heb. Zoals in de eerdere code is te zien: `<svg style="transform: translate({ mouseX  }px, { mouseY - 190 }px)" width="500" height="200">` geef ik aan de SVG deze mouseX en mouseY gegevens door bij de transform. Bij mouseY heb ik nog -190 gedaan om het iets dichter bij de cursor neer te zetten.
 
 
-## Code netter maken
+## week-1 Code netter maken
 
 Afgelopen vrijdag, 8 december, heb ik goede feedback gehad om mijn code netter te maken.
 Daarom heb ik de code van de cursor animatie netter gemaakt door inline style van de svg in CSS te zetten, en de mouseX en mouseY waardes door te geven aan de custom properties in CSS.
@@ -162,7 +162,7 @@ Bekijk hier mijn onderstaande code met comments uitleg erbij:
 
 </style>
 ```
-### Bronnen
+## week-1 Bronnen
 
 * ChatGPT
 * https://www.w3schools.com/graphics/svg_stroking.asp
