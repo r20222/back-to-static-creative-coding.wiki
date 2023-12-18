@@ -26,4 +26,14 @@ In het volgende artikel vond ik info over animaren van lijnen:
 ![image](https://github.com/r20222/back-to-static-creative-coding/assets/101579892/c430c7f7-501e-4a16-b4a7-d07e9aaf8ebc)
 
 
+## week-3 Mysterious baroque minimalist atmosphere
+
+![image](https://github.com/r20222/back-to-static-creative-coding/assets/101579892/d4fd26c5-3b0e-483d-94f7-eb83929e3e72)
+
+## week-3 inspiratie
+
+![image](https://github.com/r20222/back-to-static-creative-coding/assets/101579892/0531c521-048c-4115-b386-0327022c6e11)
+![image](https://github.com/r20222/back-to-static-creative-coding/assets/101579892/16f3f0a1-77aa-4c28-8ffa-18b5b961066b)
+![image](https://github.com/r20222/back-to-static-creative-coding/assets/101579892/4500d6ea-4da2-4d6f-a592-5d9a215dac74)
+![image](https://github.com/r20222/back-to-static-creative-coding/assets/101579892/c89f0c22-18c2-4ad1-956b-391b5c3459f1)
 
